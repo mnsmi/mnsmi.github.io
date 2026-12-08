@@ -1,6 +1,6 @@
 const ACCOUNTS = {
     "1": {
-        usernameHash: "899e468e1413205f093af31d33be5862e59509e7994ec7051e53b69caaf5632c",
+        usernameHash: "a2e3e68e15968e2dea1fde8ca8e749362d19aa4dac6987cd6f2fb0b4a0d065b4",
         passwordHash: "280d44ab1e9f79b5cce2dd4f58f5fe91f0fbacdac9f7447dffc318ceb79f2d02"
     },
 };
